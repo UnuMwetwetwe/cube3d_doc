@@ -1,0 +1,4 @@
+- wall textures
+- ceiling/floor color
+- A/D key movement
+- pos/orientation of player dependent on parsed .cub

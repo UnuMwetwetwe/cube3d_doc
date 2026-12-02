@@ -27,13 +27,13 @@ This function simply inverts the given vector, which equates to multiplying its 
 
 - vector operations :
   - `t_vector vec_add(t_vector *vec1, const t_vector *vec2);`
-     This function adds vec2 to vec1, stores the result in vec1 and returns vec1.
+     This function adds vec2 to vec1, stores it in a new variable and returns it.
   - `t_vector vec_sub(t_vector *vec1, const t_vector *vec2);`
-	 This function substracts vec2 to vec1, stores the result in vec1 and returns it.
+	 This function substracts vec2 to vec1, stores it in a new variable and returns it.
   - `t_vector vec_mult(t_vector *vec, double multiplier);`
 	 This function multiplies vec1 and vec2, stores the result in vec1 and returns vec1.
   - `t_vector vec_div(t_vector *vec, double divisor);`
-     This function divides vec1 by divisor, stores the result in vec1 and returns it.
+     This function divides vec1 by divisor, stores the result in vec1 and returns vec1.
 
 - `double vec_angle(const t_vector *vec);`
 This function returns the angle of the vector compared to the x axis.
